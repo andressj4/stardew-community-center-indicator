@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <CheckEolTargetFramework>false</CheckEolTargetFramework>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <!-- Carpeta del juego: pásala con -p:GamePath="..." si no está en una de estas. -->
+    <GamePath Condition="'$(GamePath)' == '' and Exists('C:\Program Files (x86)\Steam\steamapps\common\Stardew Valley')">C:\Program Files (x86)\Steam\steamapps\common\Stardew Valley</GamePath>
+    <GamePath Condition="'$(GamePath)' == ''">D:\Software\Steam\steamapps\common\Stardew Valley</GamePath>
+    <!-- Compila sin conexión contra el .NET 6 que trae el propio juego, sin paquetes NuGet. -->
+    <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
+    <NoStdLib>true</NoStdLib>
+    <!-- Símbolos dentro del DLL y sin rutas de este PC: los errores muestran el número de línea. -->
+    <DebugType>embedded</DebugType>
+    <Deterministic>true</Deterministic>
+    <PathMap>$(MSBuildProjectDirectory)=/BundleIndicator</PathMap>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="$(GamePath)\System*.dll;$(GamePath)\mscorlib.dll;$(GamePath)\netstandard.dll" Exclude="$(GamePath)\*.Native.dll" Private="false" />
+    <Reference Include="$(GamePath)\Stardew Valley.dll" Private="false" />
+    <Reference Include="$(GamePath)\StardewValley.GameData.dll" Private="false" />
+    <Reference Include="$(GamePath)\MonoGame.Framework.dll" Private="false" />
+    <Reference Include="$(GamePath)\xTile.dll" Private="false" />
+    <Reference Include="$(GamePath)\StardewModdingAPI.dll" Private="false" />
+    <Reference Include="$(GamePath)\smapi-internal\SMAPI.Toolkit.CoreInterfaces.dll" Private="false" />
+    <Reference Include="$(GamePath)\smapi-internal\0Harmony.dll" Private="false" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <I18n Include="i18n\*.json" />
+  </ItemGroup>
+
+  <!-- dotnet build -t:Install : compila y copia el mod a la carpeta Mods. -->
+  <Target Name="Install" DependsOnTargets="Build">
+    <Copy SourceFiles="$(TargetPath);manifest.json" DestinationFolder="$(GamePath)\Mods\BundleIndicator" />
+    <Copy SourceFiles="@(I18n)" DestinationFolder="$(GamePath)\Mods\BundleIndicator\i18n" />
+  </Target>
+</Project>

@@ -1,0 +1,11 @@
+{
+    "Name": "Community Center Indicator",
+    "Author": "ElAndresito",
+    "Version": "1.3.0",
+    "Description": "Shows an icon on items you can still donate to the Community Center, and a popup with the bundle they belong to.",
+    "UniqueID": "BundleIndicator.CommunityCenter",
+    "EntryDll": "BundleIndicator.dll",
+    "MinimumApiVersion": "4.1.10",
+    "MinimumGameVersion": "1.6.15",
+    "UpdateKeys": [ "Nexus:56224" ]
+}

@@ -1,0 +1,5 @@
+bin/
+obj/
+nexus/*.zip
+nexus/FICHA.md
+nexus/descripcion.bbcode.txt
