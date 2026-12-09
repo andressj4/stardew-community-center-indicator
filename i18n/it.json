@@ -35,10 +35,12 @@
     "config.star.name": "Stella viola",
     "config.star.tooltip": "Una piccola stella viola nell'angolo dell'icona quando l'inventario ha tutto per completare quel pacchetto.",
     "config.menu": "Menu del centro comunitario",
-    "config.menu-glow.name": "Bagliore sui pacchetti consegnabili",
+    "config.menu-glow.name": "Bagliore",
     "config.menu-glow.tooltip": "Nel menu dei pacchetti brillano quelli a cui puoi dare un oggetto adesso.",
-    "config.menu-rays.name": "Linee dorate sui pacchetti completabili",
+    "config.menu-rays.name": "Linee dorate",
     "config.menu-rays.tooltip": "Nel menu dei pacchetti, linee dorate girano intorno a un pacchetto quando hai tutto per completarlo.",
-    "config.world.name": "Anche nel centro comunitario",
-    "config.world.tooltip": "Nel centro comunitario, la nota Junimo di ogni stanza brilla se puoi consegnare qualcosa lì, e ha linee dorate se puoi completare un pacchetto."
+    "config.world.name": "Anche nelle stanze",
+    "config.world.tooltip": "Nel centro comunitario, la nota Junimo di ogni stanza brilla se puoi consegnare qualcosa lì, e ha linee dorate se puoi completare un pacchetto.",
+    "config.glow-opacity.name": "Opacità del bagliore",
+    "config.glow-opacity.tooltip": "Quanto è forte il bagliore, nel menu dei pacchetti e sulla nota Junimo di ogni stanza."
 }

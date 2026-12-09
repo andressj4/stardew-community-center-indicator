@@ -35,10 +35,12 @@
     "config.star.name": "보라색 별",
     "config.star.tooltip": "인벤토리에 꾸러미를 완성할 아이템이 모두 있으면 아이콘 모서리에 작은 보라색 별을 표시합니다.",
     "config.menu": "커뮤니티 센터 메뉴",
-    "config.menu-glow.name": "납품 가능한 꾸러미 빛내기",
+    "config.menu-glow.name": "빛",
     "config.menu-glow.tooltip": "꾸러미 메뉴에서 지금 아이템을 낼 수 있는 꾸러미가 은은하게 빛납니다.",
-    "config.menu-rays.name": "완성 가능한 꾸러미에 금색 선",
+    "config.menu-rays.name": "금색 선",
     "config.menu-rays.tooltip": "꾸러미 메뉴에서 꾸러미를 완성할 아이템이 모두 있으면 주위로 금색 선이 돕니다.",
-    "config.world.name": "커뮤니티 센터 안에서도",
-    "config.world.tooltip": "커뮤니티 센터 안에서는 낼 수 있는 게 있는 방의 주니모 쪽지가 빛나고, 꾸러미를 완성할 수 있으면 금색 선도 나옵니다."
+    "config.world.name": "방 안에서도",
+    "config.world.tooltip": "커뮤니티 센터 안에서는 낼 수 있는 게 있는 방의 주니모 쪽지가 빛나고, 꾸러미를 완성할 수 있으면 금색 선도 나옵니다.",
+    "config.glow-opacity.name": "빛 불투명도",
+    "config.glow-opacity.tooltip": "꾸러미 메뉴와 각 방의 주니모 쪽지에서 빛의 세기를 조절합니다."
 }

@@ -35,10 +35,12 @@
     "config.star.name": "Étoile violette",
     "config.star.tooltip": "Une toute petite étoile violette dans le coin de l'icône quand ton inventaire a tout pour compléter ce lot.",
     "config.menu": "Menu du centre communautaire",
-    "config.menu-glow.name": "Lueur sur les lots livrables",
+    "config.menu-glow.name": "Lueur sur les lots",
     "config.menu-glow.tooltip": "Dans le menu des lots, les lots auxquels tu peux donner un objet maintenant brillent doucement.",
-    "config.menu-rays.name": "Lignes dorées sur les lots complétables",
+    "config.menu-rays.name": "Lignes dorées",
     "config.menu-rays.tooltip": "Dans le menu des lots, des lignes dorées tournent autour d'un lot quand tu as tout pour le compléter.",
-    "config.world.name": "Aussi dans le centre communautaire",
-    "config.world.tooltip": "Dans le centre communautaire, la note Junimo de chaque salle brille si tu peux y livrer quelque chose, et a des lignes dorées si tu peux compléter un lot."
+    "config.world.name": "Aussi dans les salles",
+    "config.world.tooltip": "Dans le centre communautaire, la note Junimo de chaque salle brille si tu peux y livrer quelque chose, et a des lignes dorées si tu peux compléter un lot.",
+    "config.glow-opacity.name": "Opacité de la lueur",
+    "config.glow-opacity.tooltip": "Intensité de la lueur, dans le menu des lots et sur la note Junimo de chaque salle."
 }

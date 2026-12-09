@@ -35,10 +35,12 @@
     "config.star.name": "Estrella morada",
     "config.star.tooltip": "Una estrella morada diminuta en la esquina del icono cuando tu inventario tiene todo para completar ese lote.",
     "config.menu": "Menú del centro comunitario",
-    "config.menu-glow.name": "Brillo en lotes entregables",
+    "config.menu-glow.name": "Brillo en los lotes",
     "config.menu-glow.tooltip": "En el menú de lotes, brillan los lotes a los que puedes entregarles un objeto ahora mismo.",
-    "config.menu-rays.name": "Líneas doradas en lotes completables",
+    "config.menu-rays.name": "Líneas doradas",
     "config.menu-rays.tooltip": "En el menú de lotes giran líneas doradas alrededor de un lote cuando tienes todo para completarlo.",
-    "config.world.name": "También dentro del centro comunitario",
-    "config.world.tooltip": "Dentro del centro comunitario, la nota Junimo de cada sala brilla si puedes entregar algo ahí, y tiene líneas doradas si puedes completar un lote."
+    "config.world.name": "También en las salas",
+    "config.world.tooltip": "Dentro del centro comunitario, la nota Junimo de cada sala brilla si puedes entregar algo ahí, y tiene líneas doradas si puedes completar un lote.",
+    "config.glow-opacity.name": "Opacidad del brillo",
+    "config.glow-opacity.tooltip": "Qué tan fuerte es el brillo, en el menú de lotes y en la nota Junimo de cada sala."
 }

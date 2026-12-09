@@ -178,6 +178,8 @@ public sealed class ModEntry : Mod
 
         gmcm.AddSectionTitle(mod, T("config.menu"));
         gmcm.AddBoolOption(mod, () => Config.MenuGlow, v => Config.MenuGlow = v, T("config.menu-glow.name"), T("config.menu-glow.tooltip"));
+        gmcm.AddNumberOption(mod, () => Config.GlowOpacity, v => Config.GlowOpacity = v, T("config.glow-opacity.name"), T("config.glow-opacity.tooltip"), min: 0.1f, max: 1f, interval: 0.05f,
+            formatValue: v => $"{v * 100:0}%");
         gmcm.AddBoolOption(mod, () => Config.MenuRays, v => Config.MenuRays = v, T("config.menu-rays.name"), T("config.menu-rays.tooltip"));
         gmcm.AddBoolOption(mod, () => Config.WorldHighlights, v => Config.WorldHighlights = v, T("config.world.name"), T("config.world.tooltip"));
 
@@ -256,7 +258,7 @@ public sealed class ModEntry : Mod
                     continue;
                 Point tile = (Point)notePosition.Invoke(center, new object[] { area })!;
                 Vector2 at = Game1.GlobalToLocal(Game1.viewport, new Vector2(tile.X * 64 + 32, tile.Y * 64 + 32));
-                Highlights.Draw(e.SpriteBatch, at, deliver, complete, Config.MenuGlow, Config.MenuRays, size: 1.3f, hollow: true, depth: 1f);
+                Highlights.Draw(e.SpriteBatch, at, deliver, complete, Config.MenuGlow, Config.MenuRays, size: 1.3f, hollow: true, depth: 1f, glowOpacity: Math.Clamp(Config.GlowOpacity, 0f, 1f));
             }
         }
         catch (Exception ex)
@@ -276,7 +278,7 @@ public sealed class ModEntry : Mod
             if (Game1.activeClickableMenu is not JunimoNoteMenu { specificBundlePage: false } || __instance.complete)
                 return;
             if (Tracker.Value.GetBundle(__instance.bundleIndex) is OpenBundle state)
-                Highlights.Draw(b, __instance.bounds.Center.ToVector2(), state.CanDeliver, state.CanComplete, Config.MenuGlow, Config.MenuRays, size: 1f, hollow: false, depth: 0.87f);
+                Highlights.Draw(b, __instance.bounds.Center.ToVector2(), state.CanDeliver, state.CanComplete, Config.MenuGlow, Config.MenuRays, size: 1f, hollow: false, depth: 0.87f, glowOpacity: Math.Clamp(Config.GlowOpacity, 0f, 1f));
         }
         catch (Exception ex)
         {

@@ -21,7 +21,7 @@ public static class Highlights
     /// <param name="center">Centro en pantalla.</param>
     /// <param name="size">1 = tamaño del menú; más grande para la nota del mapa.</param>
     /// <param name="hollow">Deja libre el centro, para no tapar la nota cuando se dibuja encima.</param>
-    public static void Draw(SpriteBatch b, Vector2 center, bool canDeliver, bool canComplete, bool showGlow, bool showRays, float size, bool hollow, float depth)
+    public static void Draw(SpriteBatch b, Vector2 center, bool canDeliver, bool canComplete, bool showGlow, bool showRays, float size, bool hollow, float depth, float glowOpacity = 1f)
     {
         if (!canDeliver && !canComplete)
             return;
@@ -45,7 +45,7 @@ public static class Highlights
         {
             Texture2D texture = hollow ? (ring ??= CreateGlow(64, hollow: true)) : (glow ??= CreateGlow(64, hollow: false));
             float wave = (float)Math.Sin(time * 4);
-            float pulse = 0.8f + 0.2f * wave;
+            float pulse = (0.8f + 0.2f * wave) * glowOpacity;
             Vector2 origin = new(texture.Width / 2f);
             if (hollow)
             {
@@ -60,7 +60,7 @@ public static class Highlights
                 float radius = (84f + 10f * wave) * size;
                 b.Draw(texture, center, null, GlowColor * pulse, 0f, origin, radius * 2.2f / texture.Width, SpriteEffects.None, depth);
                 b.Draw(texture, center, null, GlowColor * pulse, 0f, origin, radius * 1.6f / texture.Width, SpriteEffects.None, depth);
-                b.Draw(texture, center, null, GlowCore, 0f, origin, radius * 1.1f / texture.Width, SpriteEffects.None, depth);
+                b.Draw(texture, center, null, GlowCore * glowOpacity, 0f, origin, radius * 1.1f / texture.Width, SpriteEffects.None, depth);
             }
         }
     }

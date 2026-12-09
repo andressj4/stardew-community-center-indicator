@@ -35,10 +35,12 @@
     "config.star.name": "Estrela roxa",
     "config.star.tooltip": "Uma estrela roxa minúscula no canto do ícone quando seu inventário tem tudo para completar esse pacote.",
     "config.menu": "Menu do centro comunitário",
-    "config.menu-glow.name": "Brilho nos pacotes entregáveis",
+    "config.menu-glow.name": "Brilho nos pacotes",
     "config.menu-glow.tooltip": "No menu de pacotes, brilham os pacotes aos quais você pode entregar um item agora.",
-    "config.menu-rays.name": "Linhas douradas em pacotes completáveis",
+    "config.menu-rays.name": "Linhas douradas",
     "config.menu-rays.tooltip": "No menu de pacotes, linhas douradas giram em volta de um pacote quando você tem tudo para completá-lo.",
-    "config.world.name": "Também no centro comunitário",
-    "config.world.tooltip": "No centro comunitário, o bilhete Junimo de cada sala brilha se você pode entregar algo ali, e ganha linhas douradas se pode completar um pacote."
+    "config.world.name": "Também nas salas",
+    "config.world.tooltip": "No centro comunitário, o bilhete Junimo de cada sala brilha se você pode entregar algo ali, e ganha linhas douradas se pode completar um pacote.",
+    "config.glow-opacity.name": "Opacidade do brilho",
+    "config.glow-opacity.tooltip": "A força do brilho, no menu de pacotes e no bilhete Junimo de cada sala."
 }

@@ -35,10 +35,12 @@
     "config.star.name": "紫色星标",
     "config.star.tooltip": "当背包里有完成该收集包的全部物品时，在图标角落显示一个小紫色星标。",
     "config.menu": "社区中心菜单",
-    "config.menu-glow.name": "可交付的收集包发光",
+    "config.menu-glow.name": "光芒",
     "config.menu-glow.tooltip": "在收集包菜单中，现在能交付物品的收集包会柔和发光。",
-    "config.menu-rays.name": "可完成的收集包显示金色线条",
+    "config.menu-rays.name": "金色线条",
     "config.menu-rays.tooltip": "在收集包菜单中，当你拥有完成某个收集包的全部物品时，周围会有金色线条旋转。",
-    "config.world.name": "社区中心内也显示",
-    "config.world.tooltip": "在社区中心里，能交付物品的房间的祝尼魔便条会发光；能完成收集包时还会出现金色线条。"
+    "config.world.name": "房间内也显示",
+    "config.world.tooltip": "在社区中心里，能交付物品的房间的祝尼魔便条会发光；能完成收集包时还会出现金色线条。",
+    "config.glow-opacity.name": "光芒不透明度",
+    "config.glow-opacity.tooltip": "调整收集包菜单和每个房间祝尼魔便条上光芒的强度。"
 }

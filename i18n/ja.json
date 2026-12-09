@@ -35,10 +35,12 @@
     "config.star.name": "紫の星",
     "config.star.tooltip": "持ち物でそのバンドルを完成できるとき、アイコンの角に小さな紫の星を表示します。",
     "config.menu": "コミュニティセンターのメニュー",
-    "config.menu-glow.name": "納品できるバンドルを光らせる",
+    "config.menu-glow.name": "光",
     "config.menu-glow.tooltip": "バンドルのメニューで、今アイテムを納品できるバンドルがやさしく光ります。",
-    "config.menu-rays.name": "完成できるバンドルに金色の線",
+    "config.menu-rays.name": "金色の線",
     "config.menu-rays.tooltip": "バンドルのメニューで、完成に必要な物がすべてそろうと、バンドルの周りを金色の線が回ります。",
-    "config.world.name": "コミュニティセンターの中でも",
-    "config.world.tooltip": "コミュニティセンターの中では、何か納品できる部屋のジュニモのメモが光り、バンドルを完成できるときは金色の線も出ます。"
+    "config.world.name": "部屋の中でも",
+    "config.world.tooltip": "コミュニティセンターの中では、何か納品できる部屋のジュニモのメモが光り、バンドルを完成できるときは金色の線も出ます。",
+    "config.glow-opacity.name": "光の不透明度",
+    "config.glow-opacity.tooltip": "バンドルのメニューと各部屋のジュニモのメモで、光の強さを調整します。"
 }

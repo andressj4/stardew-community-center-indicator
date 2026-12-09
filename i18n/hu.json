@@ -35,10 +35,12 @@
     "config.star.name": "Lila csillag",
     "config.star.tooltip": "Apró lila csillag az ikon sarkában, ha a leltárodban minden megvan a csomag teljesítéséhez.",
     "config.menu": "Közösségi ház menü",
-    "config.menu-glow.name": "Ragyogás a leadható csomagokon",
+    "config.menu-glow.name": "Ragyogás",
     "config.menu-glow.tooltip": "A csomag menüben ragyognak azok a csomagok, amelyeknek most adhatsz tárgyat.",
-    "config.menu-rays.name": "Arany vonalak a teljesíthető csomagokon",
+    "config.menu-rays.name": "Arany vonalak",
     "config.menu-rays.tooltip": "A csomag menüben arany vonalak forognak egy csomag körül, ha minden megvan a teljesítéséhez.",
-    "config.world.name": "A közösségi házban is",
-    "config.world.tooltip": "A közösségi házban minden terem Junimo cetlije ragyog, ha ott leadhatsz valamit, és arany vonalakat kap, ha teljesíthetsz egy csomagot."
+    "config.world.name": "A termekben is",
+    "config.world.tooltip": "A közösségi házban minden terem Junimo cetlije ragyog, ha ott leadhatsz valamit, és arany vonalakat kap, ha teljesíthetsz egy csomagot.",
+    "config.glow-opacity.name": "Ragyogás átlátszatlansága",
+    "config.glow-opacity.tooltip": "Milyen erős a ragyogás a csomag menüben és a termek Junimo cetlijén."
 }

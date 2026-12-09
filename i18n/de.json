@@ -35,10 +35,12 @@
     "config.star.name": "Lila Stern",
     "config.star.tooltip": "Ein winziger lila Stern in der Ecke des Symbols, wenn dein Inventar alles hat, um das Paket abzuschließen.",
     "config.menu": "Gemeinschaftszentrum-Menü",
-    "config.menu-glow.name": "Leuchten bei abgebbaren Paketen",
+    "config.menu-glow.name": "Leuchten",
     "config.menu-glow.tooltip": "Im Paketmenü leuchten Pakete, denen du jetzt einen Gegenstand geben kannst.",
-    "config.menu-rays.name": "Goldene Linien bei abschließbaren Paketen",
+    "config.menu-rays.name": "Goldene Linien",
     "config.menu-rays.tooltip": "Im Paketmenü drehen sich goldene Linien um ein Paket, wenn du alles hast, um es abzuschließen.",
-    "config.world.name": "Auch im Gemeinschaftszentrum",
-    "config.world.tooltip": "Im Gemeinschaftszentrum leuchtet die Junimo-Notiz jedes Raums, wenn du dort etwas abgeben kannst, und bekommt goldene Linien, wenn du ein Paket abschließen kannst."
+    "config.world.name": "Auch in den Räumen",
+    "config.world.tooltip": "Im Gemeinschaftszentrum leuchtet die Junimo-Notiz jedes Raums, wenn du dort etwas abgeben kannst, und bekommt goldene Linien, wenn du ein Paket abschließen kannst.",
+    "config.glow-opacity.name": "Deckkraft des Leuchtens",
+    "config.glow-opacity.tooltip": "Wie stark das Leuchten ist, im Paketmenü und an der Junimo-Notiz jedes Raums."
 }

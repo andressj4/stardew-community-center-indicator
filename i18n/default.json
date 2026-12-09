@@ -35,10 +35,12 @@
     "config.star.name": "Purple star",
     "config.star.tooltip": "A tiny purple star in the corner of the icon when your inventory has everything to complete that bundle.",
     "config.menu": "Community Center menu",
-    "config.menu-glow.name": "Glow on deliverable bundles",
+    "config.menu-glow.name": "Glow on bundles",
     "config.menu-glow.tooltip": "In the bundle menu, bundles you can give an item to right now glow softly.",
-    "config.menu-rays.name": "Gold lines on completable bundles",
+    "config.menu-rays.name": "Gold lines",
     "config.menu-rays.tooltip": "Gold lines spin around a bundle in the bundle menu when you have everything to complete it.",
-    "config.world.name": "Also inside the Community Center",
-    "config.world.tooltip": "Inside the Community Center, each room's Junimo note glows if you can deliver something there, and gets gold lines if you can complete a bundle."
+    "config.world.name": "In the rooms too",
+    "config.world.tooltip": "Inside the Community Center, each room's Junimo note glows if you can deliver something there, and gets gold lines if you can complete a bundle.",
+    "config.glow-opacity.name": "Glow opacity",
+    "config.glow-opacity.tooltip": "How strong the glow is, in the bundle menu and on each room's Junimo note."
 }

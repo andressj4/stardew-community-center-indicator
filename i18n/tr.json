@@ -35,10 +35,12 @@
     "config.star.name": "Mor yıldız",
     "config.star.tooltip": "Envanterinde o paketi tamamlamak için her şey olduğunda simgenin köşesinde küçük bir mor yıldız.",
     "config.menu": "Topluluk merkezi menüsü",
-    "config.menu-glow.name": "Teslim edilebilir paketlerde parıltı",
+    "config.menu-glow.name": "Parıltı",
     "config.menu-glow.tooltip": "Paket menüsünde, şu an eşya verebileceğin paketler hafifçe parlar.",
-    "config.menu-rays.name": "Tamamlanabilir paketlerde altın çizgiler",
+    "config.menu-rays.name": "Altın çizgiler",
     "config.menu-rays.tooltip": "Paket menüsünde, bir paketi tamamlamak için her şeye sahipsen etrafında altın çizgiler döner.",
-    "config.world.name": "Topluluk merkezinin içinde de",
-    "config.world.tooltip": "Topluluk merkezinde, bir şey teslim edebileceğin odanın Junimo notu parlar; bir paketi tamamlayabiliyorsan altın çizgiler de çıkar."
+    "config.world.name": "Odalarda da",
+    "config.world.tooltip": "Topluluk merkezinde, bir şey teslim edebileceğin odanın Junimo notu parlar; bir paketi tamamlayabiliyorsan altın çizgiler de çıkar.",
+    "config.glow-opacity.name": "Parıltı opaklığı",
+    "config.glow-opacity.tooltip": "Paket menüsünde ve her odanın Junimo notunda parıltının ne kadar güçlü olacağı."
 }

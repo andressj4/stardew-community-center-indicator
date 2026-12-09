@@ -41,6 +41,9 @@ public sealed class ModConfig
     /// <summary>Menú de lotes: brillo en los lotes a los que puedes entregarles algo ahora.</summary>
     public bool MenuGlow { get; set; } = true;
 
+    /// <summary>Opacidad del brillo (0.1 a 1), en el menú y en las notas de las salas.</summary>
+    public float GlowOpacity { get; set; } = 1f;
+
     /// <summary>Menú de lotes: líneas grises si puedes entregar algo, doradas si puedes completarlo.</summary>
     public bool MenuRays { get; set; } = true;
 
