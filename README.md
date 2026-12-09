@@ -43,7 +43,7 @@ Each patch is set up on its own: if a game version (for example Android) lacks a
 
 ## Reporting a problem
 
-Open an issue or a bug report on Nexus with:
+Report it in the Bugs or Posts tab of the [Nexus page](https://www.nexusmods.com/stardewvalley/mods/56224), with:
 
 - A link to your SMAPI log, uploaded at [smapi.io/log](https://smapi.io/log). If part of the mod can't start on your platform, the log has a warning saying which part.
 - Your platform (Windows, Linux, macOS or Android) and your Stardew Valley, SMAPI and mod versions.
