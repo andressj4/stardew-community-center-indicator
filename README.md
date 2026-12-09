@@ -41,6 +41,14 @@ dotnet build -c Release -p:GamePath="C:\path\to\Stardew Valley"
 
 Each patch is set up on its own: if a game version (for example Android) lacks a method, only that feature turns off.
 
+## Reporting a problem
+
+Open an issue or a bug report on Nexus with:
+
+- A link to your SMAPI log, uploaded at [smapi.io/log](https://smapi.io/log). If part of the mod can't start on your platform, the log has a warning saying which part.
+- Your platform (Windows, Linux, macOS or Android) and your Stardew Valley, SMAPI and mod versions.
+- What you did, what you expected, and what happened instead.
+
 ## AI disclosure
 
 This mod, its translations and this README were written with Claude (Anthropic), following my requests, and tested in game.
